@@ -65,10 +65,6 @@ const projects = [
         linkedin: "https://www.linkedin.com/in/nishtha-dewangan-09aaa6337",
       },
       {
-        name: "Prasidhee Mishra",
-        linkedin: "https://www.linkedin.com/in/prasidhee-mishra-b144ab332",
-      },
-      {
         name: "Stuti Shivhare",
         linkedin: "https://www.linkedin.com/in/stuti-shivhare-919ba2213",
       },
@@ -90,10 +86,6 @@ const projects = [
       {
         name: "Nishtha Dewangan",
         linkedin: "https://www.linkedin.com/in/nishtha-dewangan-09aaa6337",
-      },
-      {
-        name: "Prasidhee Mishra",
-        linkedin: "https://www.linkedin.com/in/prasidhee-mishra-b144ab332",
       },
       {
         name: "Stuti Shivhare",
