@@ -71,7 +71,6 @@ const isMobile = window.innerWidth <= 768;
             <div className="hologram">
                 <h2>💡 About Me</h2>
                 <p>
-                    **💡 About Me**
 
 Mehul is a Computer Science undergraduate, full-stack developer, and entrepreneur passionate about building technology-driven solutions. With experience spanning web development, machine learning, and product engineering, he has co-founded a startup, secured government and international funding, and developed impactful projects. A hackathon winner and aspiring innovator, he enjoys turning ideas into scalable products through technology and creativity.
                 </p>
