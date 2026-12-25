@@ -121,7 +121,7 @@ select {
   top: 26%;
   left: 35%;
   transform: translate(100%, -50%);
-  width: 400px;
+  width: 800px;
   padding: 16px;
   border-radius: 12px;
   background: rgba(0, 255, 255, 0.08);
@@ -232,7 +232,7 @@ select {
 }
 
 .hologramform {
-  width: 850px;
+  width: 400px;
   top: 115px;
   padding: 16px;
   border-radius: 12px;
