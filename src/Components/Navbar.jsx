@@ -107,7 +107,7 @@ const Navbar = () => {
           <audio ref={audioRef} src="/assets/sounds/site-sound.mp3" preload="auto" />
           {/* Resume */}
           <a
-            href="/assets/Resume/Mehul_Resume.pdf"
+            href="/assets/Resume/Mehul_Kumar_Swarnber_Sept2026.pdf"
             target="_blank"
             rel="noopener noreferrer"
             style={{
