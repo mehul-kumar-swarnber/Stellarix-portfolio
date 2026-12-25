@@ -71,9 +71,9 @@ const isMobile = window.innerWidth <= 768;
             <div className="hologram">
                 <h2>💡 About Me</h2>
                 <p>
-                    I’m a tech enthusiast and B.Tech student at Government Engineering College Raipur, passionate about blending technology with creativity to build impactful solutions. I completed my schooling at Krishna Public School, Dunda, and am currently focused on web development.
+                    **💡 About Me**
 
-
+Mehul is a Computer Science undergraduate, full-stack developer, and entrepreneur passionate about building technology-driven solutions. With experience spanning web development, machine learning, and product engineering, he has co-founded a startup, secured government and international funding, and developed impactful projects. A hackathon winner and aspiring innovator, he enjoys turning ideas into scalable products through technology and creativity.
                 </p>
                 <p style={{
                     fontSize: '0.75rem',
